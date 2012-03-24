@@ -4,7 +4,7 @@ h2. Forking to your account
 
 p. The first thing you need to do is fork the Pentaho repository into your GitHub account.  This creates an exact copy of the Pentaho repo as it exists at the time of the fork in your personal GitHub space.  This copy is not updated as the Pentaho repository gets updated, but we'll cover how to keep it updated later.
 
-p. From the "Mondrian":http://github.com/pentaho/mondrian repository page click the Fork button near the top left:
+p. From the "Mondrian":http://github.com/pentaho/mondrian repository page click the Fork button near the top right:
 !http://help.github.com/images/bootcamp/bootcamp_3_fork.jpg(fork button)!
 
 p. Once you have done this, GitHub will redirect you to your newly forked repository.
@@ -40,7 +40,7 @@ Switched to a new branch '3.4'</code></pre>
 
 h2. Adding upstream and local settings
 
-p. In order to be able to keep your repository up-to-date with the Pentaho Mondrian repository, and to be able to marge your changes with changes made while you were developing your feature, we will add a new remote called 'upstream' that will point to the Pentaho repository directly.
+p. In order to be able to keep your repository up-to-date with the Pentaho Mondrian repository, and to be able to merge your changes with changes made while you were developing your feature, we will add a new remote called 'upstream' that will point to the Pentaho repository directly.
 
 <pre><code>$ git remote add upstream git://github.com/pentaho/mondrian.git</code></pre>
 
@@ -55,7 +55,7 @@ h2. Merging upstream changes
 p. It is important during development that you keep your repository updated with any changes made to the Pentaho Mondrian repository.  This not only ensures that your are always working with the most recent code available for your working branch, but also ensures that your changes do not break any new or updated tests.
 
 p. To update and merge changes from the upstream repository, do the following:
-<pre><code>$ git fetch upstream
+<pre><code>$ git fetch upstream [branch]
 $ git merge upstream/[branch]</code></pre>Where [branch] is the current branch you're working on.
 
 p. If you are using a version of git prior to 1.7.6, you need to add the _--no-ff_ flag in order to disable fast-forward merges:
