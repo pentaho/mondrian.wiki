@@ -65,6 +65,12 @@ p. If there are any merge conflicts, git will let you know.  Otherwise, your loc
 
 p. This should always be the 2nd last step performed before issuing a pull request.  The last step being, of course, running the tests again after the merge to ensure nothing is broken.
 
+h2. Verifying the coding style
+
+p. The Mondrian project require that all contributions conform to the coding style that we have pre-defined. To verify that your contribution conforms to those standards, you can use the checkFile utility. From the project's root folder you must run and fix all the problems reported by the following command:
+
+<pre><code>$ ./bin/checkFile.sh --under [folder where you made some changes, probably "./src"]</code></pre>
+
 h2. Generating a Pull Request
 
 p. A pull request is the way GitHub manages the process of merging changes between forked repositories.  Generating a pull request starts a conversation with the Pentaho Mondrian development team asking them to review the changes you've made, comment on them, and optionally choose to merge the changes into the main repository or return them to you for additional changes.
